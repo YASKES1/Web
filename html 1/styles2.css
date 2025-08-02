@@ -1,0 +1,12 @@
+body{text-align: center; background: #FFF8DC; }
+p{font-family: Arial, Helvetica, sans-serif, font-size: 1.1em}
+h2{text-align: center; font-family: Lucida Console, Arial, Helvetica, sans-serif; color: #D2691E font-size: 1.5em; font-weight: bold}
+
+
+a.list { font-family: Arial, Helvetica, sans-serif; font-size: 22px; font-weight: bolder; text-decoration: none; line-height: 32px}
+a.list:link{color: #00FFFF}
+a.list:visited link {color: #8A2BE2}
+a.list:hover {color:#DC143C ; background:#FFE4C4 }
+.center-img {
+  display: block;
+  margin: 0 auto;}
